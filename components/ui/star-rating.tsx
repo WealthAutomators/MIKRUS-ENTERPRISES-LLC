@@ -21,9 +21,9 @@ export function StarRating({ rating, reviews, size = "sm", showCount = true, cla
             className={cn(
               starSize,
               i < Math.floor(rating)
-                ? "fill-accent text-accent"
+                ? "fill-sage text-sage"
                 : i < rating
-                  ? "fill-accent/50 text-accent"
+                  ? "fill-sage/50 text-sage"
                   : "fill-muted text-muted"
             )}
           />

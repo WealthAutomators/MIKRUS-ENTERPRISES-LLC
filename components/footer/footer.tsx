@@ -1,95 +1,81 @@
 import Link from "next/link";
-import Image from "next/image";
-import { Globe, Share2, Users } from "lucide-react";
 import { company } from "@/data/company";
 import { footerLinks, paymentMethods } from "@/data/navigation";
+import { BrandMark } from "@/components/navbar/brand-mark";
 import { Container } from "@/components/ui/container";
-import { Separator } from "@/components/ui/separator";
 
 export function Footer() {
   return (
-    <footer className="border-t border-border bg-card">
-      <Container className="py-12">
-        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+    <footer className="border-t border-border bg-primary text-primary-foreground">
+      <Container className="py-16 md:py-20">
+        <div className="grid gap-12 lg:grid-cols-[1.2fr_repeat(4,1fr)]">
           <div>
-            <Image src="/logo/logo.svg" alt={company.name} width={220} height={44} className="mb-4 h-11 w-auto" />
-            <p className="text-sm leading-relaxed text-muted-foreground">{company.description}</p>
-            <div className="mt-4 flex gap-3">
-              <a href={company.social.instagram} className="text-muted-foreground transition-colors hover:text-primary" aria-label="Instagram">
-                <Share2 className="h-5 w-5" />
+            <BrandMark inverted className="items-start text-left" />
+            <p className="mt-6 max-w-sm text-sm leading-relaxed text-primary-foreground/70">
+              {company.description}
+            </p>
+            <address className="mt-6 not-italic text-sm leading-relaxed text-primary-foreground/70">
+              {company.name}
+              <br />
+              {company.address.street}
+              <br />
+              {company.address.city}, {company.address.state} {company.address.zip}
+              <br />
+              <a href={`mailto:${company.email}`} className="mt-2 inline-block hover:text-primary-foreground">
+                {company.email}
               </a>
-              <a href={company.social.facebook} className="text-muted-foreground transition-colors hover:text-primary" aria-label="Facebook">
-                <Users className="h-5 w-5" />
-              </a>
-              <a href={company.social.twitter} className="text-muted-foreground transition-colors hover:text-primary" aria-label="Twitter">
-                <Globe className="h-5 w-5" />
-              </a>
+            </address>
+          </div>
+
+          <FooterColumn title="Shop" links={footerLinks.shop} />
+          <FooterColumn title="Collections" links={footerLinks.collections} />
+          <FooterColumn title="The Shop" links={footerLinks.company} />
+          <div>
+            <FooterColumn title="Account & Care" links={footerLinks.customerCare} />
+            <div className="mt-8">
+              <FooterColumn title="Legal" links={footerLinks.legal} />
             </div>
           </div>
-
-          <div>
-            <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider">Company</h3>
-            <ul className="space-y-2.5">
-              {footerLinks.company.map((link) => (
-                <li key={link.label}>
-                  <Link href={link.href} className="text-sm text-muted-foreground transition-colors hover:text-primary">
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div>
-            <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider">Customer Care</h3>
-            <ul className="space-y-2.5">
-              {footerLinks.customerCare.map((link) => (
-                <li key={link.label}>
-                  <Link href={link.href} className="text-sm text-muted-foreground transition-colors hover:text-primary">
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-            <h3 className="mb-4 mt-8 text-sm font-semibold uppercase tracking-wider">Legal</h3>
-            <ul className="space-y-2.5">
-              {footerLinks.legal.map((link) => (
-                <li key={link.label}>
-                  <Link href={link.href} className="text-sm text-muted-foreground transition-colors hover:text-primary">
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div>
-            <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider">Contact</h3>
-            <ul className="space-y-2.5 text-sm text-muted-foreground">
-              <li>
-                {company.address.street}<br />
-                {company.address.city}, {company.address.state} {company.address.zip}
-              </li>
-              <li>
-                <a href={`mailto:${company.email}`} className="transition-colors hover:text-primary">
-                  {company.email}
-                </a>
-              </li>
-            </ul>
-          </div>
         </div>
       </Container>
 
-      <Separator />
-
-      <Container className="flex flex-col items-center justify-between gap-4 py-6 sm:flex-row">
-        <p className="text-sm text-muted-foreground">{company.copyright}</p>
-        <div className="flex items-center gap-2">
-          {paymentMethods.map((method) => (
-            <Image key={method.name} src={method.icon} alt={method.name} width={40} height={28} />
-          ))}
-        </div>
-      </Container>
+      <div className="border-t border-primary-foreground/15">
+        <Container className="flex flex-col items-start justify-between gap-4 py-6 sm:flex-row sm:items-center">
+          <p className="text-xs tracking-wide text-primary-foreground/60">{company.copyright}</p>
+          <div className="flex items-center gap-2 opacity-80">
+            {paymentMethods.map((method) => (
+              <span key={method.name} className="text-[10px] uppercase tracking-[0.14em] text-primary-foreground/70">
+                {method.name}
+              </span>
+            ))}
+          </div>
+        </Container>
+      </div>
     </footer>
+  );
+}
+
+function FooterColumn({
+  title,
+  links,
+}: {
+  title: string;
+  links: { label: string; href: string }[];
+}) {
+  return (
+    <div>
+      <h3 className="mb-4 text-[11px] font-medium uppercase tracking-[0.2em] text-primary-foreground/55">
+        {title}
+      </h3>
+      <ul className="space-y-2.5">
+        {links.map((link) => (
+          <li key={link.label}>
+            <Link href={link.href} className="text-sm text-primary-foreground/80 transition-colors hover:text-primary-foreground">
+              {link.label}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
   );
 }

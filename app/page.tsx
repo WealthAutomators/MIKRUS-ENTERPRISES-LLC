@@ -1,28 +1,34 @@
 import { HeroBanner } from "@/components/homepage/hero-banner";
-import { CategoryCarousel } from "@/components/homepage/category-carousel";
-import { DealsOfTheDay } from "@/components/homepage/deals-of-the-day";
-import { FeaturesRow } from "@/components/homepage/features-row";
+import { BrandStatement } from "@/components/homepage/brand-statement";
+import { CuratedCollections } from "@/components/homepage/curated-collections";
 import { FeaturedCollection } from "@/components/homepage/featured-collection";
-import { PromotionalBanner } from "@/components/homepage/promotional-banner";
-import { BestSellers } from "@/components/homepage/best-sellers";
-import { AboutSection } from "@/components/homepage/about-section";
+import { EditorialFeature } from "@/components/homepage/editorial-feature";
 import { NewArrivals } from "@/components/homepage/new-arrivals";
-import { CustomerReviews } from "@/components/homepage/customer-reviews";
+import { MikrusEdit } from "@/components/homepage/mikrus-edit";
+import { HomeObjectsFeature } from "@/components/homepage/home-objects-feature";
+import { EverydayPersonalFeature } from "@/components/homepage/everyday-personal-feature";
+import { BestSellers } from "@/components/homepage/best-sellers";
+import { SecondaryCampaign } from "@/components/homepage/secondary-campaign";
+import { PromotionalStrip } from "@/components/homepage/promotional-strip";
+import { BrandPhilosophy } from "@/components/homepage/brand-philosophy";
 import { Newsletter } from "@/components/homepage/newsletter";
 
 export default function HomePage() {
   return (
     <>
       <HeroBanner />
-      <CategoryCarousel />
-      <DealsOfTheDay />
-      <FeaturesRow />
+      <BrandStatement />
+      <CuratedCollections />
       <FeaturedCollection />
-      <PromotionalBanner />
-      <BestSellers />
-      <AboutSection />
+      <EditorialFeature />
       <NewArrivals />
-      <CustomerReviews />
+      <MikrusEdit />
+      <HomeObjectsFeature />
+      <EverydayPersonalFeature />
+      <BestSellers />
+      <SecondaryCampaign />
+      <PromotionalStrip />
+      <BrandPhilosophy />
       <Newsletter />
     </>
   );

@@ -16,12 +16,12 @@ interface PageHeroProps {
 
 export function PageHero({ title, description, breadcrumbs }: PageHeroProps) {
   return (
-    <div className="border-b border-border bg-muted/30">
-      <Container className="py-6 md:py-8">
-        <nav aria-label="Breadcrumb" className="mb-4">
-          <ol className="flex flex-wrap items-center gap-1.5 text-sm text-muted-foreground">
+    <div className="border-b border-border bg-muted/40">
+      <Container className="py-10 md:py-14">
+        <nav aria-label="Breadcrumb" className="mb-6">
+          <ol className="flex flex-wrap items-center gap-1.5 text-xs uppercase tracking-[0.16em] text-muted-foreground">
             <li>
-              <Link href="/" className="flex items-center gap-1 transition-colors hover:text-primary">
+              <Link href="/" className="flex items-center gap-1 transition-colors hover:text-foreground">
                 <Home className="h-3.5 w-3.5" />
                 <span className="sr-only sm:not-sr-only">Home</span>
               </Link>
@@ -30,7 +30,7 @@ export function PageHero({ title, description, breadcrumbs }: PageHeroProps) {
               <li key={index} className="flex items-center gap-1.5">
                 <ChevronRight className="h-3.5 w-3.5 shrink-0" />
                 {item.href ? (
-                  <Link href={item.href} className="transition-colors hover:text-primary">
+                  <Link href={item.href} className="transition-colors hover:text-foreground">
                     {item.label}
                   </Link>
                 ) : (
@@ -40,7 +40,7 @@ export function PageHero({ title, description, breadcrumbs }: PageHeroProps) {
             ))}
           </ol>
         </nav>
-        {title && <h1 className="text-3xl font-semibold tracking-tight md:text-4xl">{title}</h1>}
+        {title && <h1 className="font-serif text-4xl font-medium tracking-tight md:text-5xl">{title}</h1>}
         {description && (
           <p className="mt-3 max-w-2xl text-muted-foreground leading-relaxed">{description}</p>
         )}
@@ -58,7 +58,7 @@ interface PageSectionProps {
 export function PageSection({ title, children, className }: PageSectionProps) {
   return (
     <section className={cn("py-8 md:py-10", className)}>
-      {title && <h2 className="mb-4 text-xl font-semibold md:text-2xl">{title}</h2>}
+      {title && <h2 className="mb-4 font-serif text-2xl md:text-3xl">{title}</h2>}
       <div className="prose-store text-muted-foreground leading-relaxed">{children}</div>
     </section>
   );
@@ -73,7 +73,7 @@ export function PolicyList({ items }: PolicyListProps) {
     <ul className="mt-3 space-y-2">
       {items.map((item) => (
         <li key={item} className="flex items-start gap-3 text-sm md:text-base">
-          <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
+          <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
           {item}
         </li>
       ))}

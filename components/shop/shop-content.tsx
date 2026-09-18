@@ -2,10 +2,9 @@
 
 import { useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { products as allProducts } from "@/data/products";
+import { products as allProducts, getEffectivePrice } from "@/data/products";
 import { sortOptions } from "@/data/homepage";
 import { Product } from "@/types";
-import { getEffectivePrice } from "@/data/products";
 import { Container } from "@/components/ui/container";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Button } from "@/components/ui/button";
@@ -14,6 +13,7 @@ import { ShopSidebar } from "@/components/shop/shop-sidebar";
 import { SlidersHorizontal } from "lucide-react";
 
 const ITEMS_PER_PAGE = 12;
+const MAX_PRICE = Math.ceil(Math.max(...allProducts.map((p) => getEffectivePrice(p))) / 50) * 50;
 
 function sortProducts(items: Product[], sort: string): Product[] {
   const sorted = [...items];
@@ -41,7 +41,7 @@ export function ShopContent() {
   const [selectedCategories, setSelectedCategories] = useState<string[]>(
     initialCategory ? [initialCategory] : []
   );
-  const [priceRange, setPriceRange] = useState<[number, number]>([0, 150]);
+  const [priceRange, setPriceRange] = useState<[number, number]>([0, MAX_PRICE]);
   const [inStockOnly, setInStockOnly] = useState(false);
   const [saleOnly, setSaleOnly] = useState(initialSale);
   const [sort, setSort] = useState("featured");
@@ -110,7 +110,7 @@ export function ShopContent() {
   return (
     <Container className="py-8 md:py-12">
       <div className="mb-8">
-        <h1 className="text-3xl font-semibold tracking-tight">Shop</h1>
+        <h1 className="font-serif text-4xl tracking-tight">The Shop</h1>
         <p className="mt-2 text-muted-foreground">{filteredProducts.length} products</p>
       </div>
 
@@ -166,7 +166,7 @@ export function ShopContent() {
                 onClick={() => {
                   setSearch("");
                   setSelectedCategories([]);
-                  setPriceRange([0, 150]);
+                  setPriceRange([0, MAX_PRICE]);
                   setInStockOnly(false);
                   setSaleOnly(false);
                   setPage(1);
