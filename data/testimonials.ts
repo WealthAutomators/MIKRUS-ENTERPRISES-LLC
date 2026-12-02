@@ -6,7 +6,7 @@ export const testimonials: Testimonial[] = [
     name: "Elena V.",
     rating: 5,
     text: "Replaced an older one with the Minimal Wall Clock and it's a clear upgrade. Details like the minimal numeral-free face and the easy wall mount make it a pleasure to use.",
-    location: "Farmington, CT",
+    location: "Austin, TX",
   },
   {
     id: "2",
