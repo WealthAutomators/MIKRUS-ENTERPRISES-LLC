@@ -26,11 +26,11 @@ export default function AboutPage() {
           <PageSection title="The shop">
             <p>
               MIKRUS ENTERPRISES LLC was founded as a quietly edited retailer for contemporary living —
-              a Farmington shop for people who want fewer, better objects. We look first for usefulness,
+              a shop for people who want fewer, better objects. We look first for usefulness,
               then for design, materials, and the way a piece will live in a real house.
             </p>
             <p className="mt-4">
-              From {company.address.street} in {company.address.city}, {company.address.state}, we assemble
+              We assemble
               an assortment across home, table, travel, work, and personal life. Technology is present,
               but never the point. The point is a calmer, more considered everyday.
             </p>

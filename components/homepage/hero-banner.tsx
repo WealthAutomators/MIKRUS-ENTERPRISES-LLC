@@ -35,7 +35,7 @@ export function HeroBanner() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
         >
-          <p className="text-[11px] uppercase tracking-[0.32em] text-ivory/80">Farmington, Connecticut</p>
+          <p className="text-[11px] uppercase tracking-[0.32em] text-ivory/80">Contemporary living</p>
           <h1 className="mt-4 font-serif text-4xl font-medium leading-[1.05] sm:text-5xl md:text-6xl lg:text-7xl">
             {slide.headline}
           </h1>

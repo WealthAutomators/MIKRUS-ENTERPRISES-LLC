@@ -3,15 +3,8 @@ export const company = {
   shortName: "MIKRUS",
   tagline: "Objects for a life well considered.",
   description:
-    "MIKRUS ENTERPRISES LLC is a Farmington, Connecticut shop for thoughtfully selected products — useful, well-made, and meant for contemporary living.",
+    "MIKRUS ENTERPRISES LLC is a shop for thoughtfully selected products — useful, well-made, and meant for contemporary living.",
   email: "mikrus.enterprises.llc@gmail.com",
-  address: {
-    street: "42 Oakland Ave",
-    city: "Farmington",
-    state: "CT",
-    zip: "06032",
-    country: "United States",
-  },
   social: {
     instagram: "https://instagram.com/mikrusenterprises",
     facebook: "https://facebook.com/mikrusenterprises",

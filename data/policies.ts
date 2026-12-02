@@ -54,7 +54,7 @@ export const faqItems = [
 
 export const shippingPolicy = {
   title: "Shipping Policy",
-  description: "How MIKRUS ENTERPRISES LLC delivers from Farmington, Connecticut.",
+  description: "How MIKRUS ENTERPRISES LLC delivers your order.",
   sections: [
     {
       title: "Processing Time",
@@ -200,7 +200,7 @@ export const privacyPolicy = {
     },
     {
       title: "Contact",
-      content: `For privacy-related inquiries, contact us at ${company.email} or write to: ${company.name}, ${company.address.street}, ${company.address.city}, ${company.address.state} ${company.address.zip}.`,
+      content: `For privacy-related inquiries, contact us at ${company.email}.`,
     },
   ],
 };
@@ -237,7 +237,7 @@ export const termsPolicy = {
     {
       title: "Governing Law",
       content:
-        "These terms are governed by the laws of the State of Connecticut, United States. Any disputes shall be resolved in the courts of Hartford County, Connecticut.",
+        "These terms are governed by the laws of the State of Connecticut, United States. Any disputes shall be resolved in the courts of Connecticut.",
     },
   ],
 };

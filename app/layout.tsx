@@ -28,7 +28,6 @@ export const metadata: Metadata = {
   applicationName: company.name,
   keywords: [
     "MIKRUS ENTERPRISES LLC",
-    "Farmington Connecticut shop",
     "contemporary home objects",
     "quiet luxury retail",
     "considered living",
@@ -58,14 +57,6 @@ const jsonLd = {
   description: company.description,
   email: company.email,
   url: siteUrl,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: company.address.street,
-    addressLocality: company.address.city,
-    addressRegion: company.address.state,
-    postalCode: company.address.zip,
-    addressCountry: "US",
-  },
   openingHours: "Mo-Fr 09:00-18:00",
 };
 

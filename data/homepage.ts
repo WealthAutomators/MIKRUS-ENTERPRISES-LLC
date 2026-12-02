@@ -6,7 +6,7 @@ export const heroSlides: HeroSlide[] = [
     image: "/hero/editorial.jpg",
     headline: "Objects for a Life Well Considered",
     description:
-      "A Farmington shop of useful, well-made things — selected for design, durability, and the way they live in a contemporary home.",
+      "A shop of useful, well-made things — selected for design, durability, and the way they live in a contemporary home.",
     ctaText: "Explore the Shop",
     ctaLink: "/shop",
     secondaryCtaText: "The Mikrus Edit",
@@ -15,7 +15,7 @@ export const heroSlides: HeroSlide[] = [
 ];
 
 export const brandStatement = {
-  kicker: "Established in Farmington",
+  kicker: "Established with care",
   title: "Considered living, beautifully simplified.",
   body: "MIKRUS is not a marketplace of everything. It is a tightly edited shop of objects that earn their place — in the kitchen, on the desk, in a bag, at the table. We look for usefulness first, then design, then the quiet confidence of good materials.",
 };
@@ -70,7 +70,7 @@ export const features: Feature[] = [
     id: "1",
     icon: "truck",
     title: "Complimentary Shipping",
-    description: "Free standard shipping on orders over $75, from Farmington to your door.",
+    description: "Free standard shipping on orders over $75, straight to your door.",
   },
   {
     id: "2",
@@ -183,7 +183,7 @@ export const homeObjectsFeature = {
 export const everydayPersonalFeature = {
   kicker: "On the person",
   title: "Routines, travel, work, and the day as it is.",
-  body: "A wallet that thins with use. A tumbler on the desk. A scarf for a Farmington morning. Personal objects should be as considered as the rooms they leave from.",
+  body: "A wallet that thins with use. A tumbler on the desk. A scarf for a cold morning. Personal objects should be as considered as the rooms they leave from.",
   image: "/editorial/everyday.jpg",
   ctaText: "Shop Personal",
   ctaLink: "/categories/personal",
@@ -232,7 +232,7 @@ export const promotionalBanner: PromoBanner = {
 export const aboutSection = {
   title: "A Connecticut shop, edited for contemporary life.",
   description:
-    "From 42 Oakland Ave in Farmington, MIKRUS ENTERPRISES LLC selects products for modern households, professionals, and gift buyers who care how things look and how they work. The assortment is broad enough to furnish a life — and narrow enough to trust.",
+    "MIKRUS ENTERPRISES LLC selects products for modern households, professionals, and gift buyers who care how things look and how they work. The assortment is broad enough to furnish a life — and narrow enough to trust.",
   checklist: [
     "Selected for usefulness, design, and everyday relevance",
     "Home, table, travel, work, and personal essentials",

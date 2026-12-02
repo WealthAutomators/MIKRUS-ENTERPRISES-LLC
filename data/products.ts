@@ -1143,7 +1143,7 @@ export const products: Product[] = [
     images: [
       "/products/wool-scarf-1.jpg"
     ],
-    description: "A long cable-knit wool scarf with real weight and a grey oatmeal color. Wrap it twice against a Farmington morning; it is a winter object, not a fashion extra.",
+    description: "A long cable-knit wool scarf with real weight and a grey oatmeal color. Wrap it twice against a cold morning; it is a winter object, not a fashion extra.",
     features: [
       "Heavy cable knit",
       "Generous length",

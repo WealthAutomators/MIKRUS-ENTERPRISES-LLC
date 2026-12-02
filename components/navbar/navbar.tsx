@@ -200,11 +200,6 @@ export function Navbar() {
                   </Link>
                 </div>
               </nav>
-              <div className="border-t border-border px-5 py-4 text-xs leading-relaxed text-muted-foreground">
-                {company.address.street}
-                <br />
-                {company.address.city}, {company.address.state} {company.address.zip}
-              </div>
             </motion.aside>
           </motion.div>
         )}
