@@ -7,8 +7,6 @@ This storefront is a visual and catalog transformation of the existing ecommerce
 ## Company
 
 **MIKRUS ENTERPRISES LLC**  
-42 Oakland Ave  
-Farmington, CT 06032  
 mikrus.enterprises.llc@gmail.com
 
 ## Tech Stack
